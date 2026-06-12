@@ -1,0 +1,56 @@
+2026-03-31 17:36:05 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-31 17:36:05 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\VTIWAS2\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-31 17:36:07 [main] INFO  c.s.util.ResourceLoader - Reading resource from path: test-data/flightReservation/passenger1.json
+2026-03-31 17:36:07 [main] INFO  com.seleniumabstract.util.JsonUtil - testData is read com.seleniumabstract.tests.flightreservation.model.FlightReservationTestData@10dc7d6
+2026-03-31 17:36:07 [main] INFO  c.s.p.f.RegistrationPage - Initializing Registration page
+2026-03-31 17:36:07 [main] INFO  c.s.p.f.RegistrationPage - Navigating to Registration page: https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html#
+2026-03-31 17:36:07 [main] INFO  c.s.p.f.RegistrationPage - Registration page is loaded
+2026-03-31 17:36:07 [main] INFO  c.s.p.f.RegistrationPage - Entered user details: John Doe
+2026-03-31 17:36:07 [main] INFO  c.s.p.f.RegistrationPage - Entered user credentials: john@selenium.com ****
+2026-03-31 17:36:08 [main] INFO  c.s.p.f.RegistrationPage - Entered user address: 123 Main St, Anytown, JohnsCode
+2026-03-31 17:36:08 [main] INFO  c.s.p.f.RegistrationPage - Clicked on Register button
+2026-03-31 17:36:14 [main] INFO  c.s.p.f.FlightConfirmationPage - Confimation number is: 2026-3-1774958773711
+2026-03-31 17:36:14 [main] INFO  c.s.p.f.FlightConfirmationPage - Tax value is: $89 USD
+2026-03-31 17:36:14 [main] INFO  c.s.p.f.FlightConfirmationPage - Total price is:$584 USD
+2026-03-31 17:36:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-31 17:36:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\VTIWAS2\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-31 17:36:15 [main] INFO  c.s.util.ResourceLoader - Reading resource from path: test-data/flightReservation/passenger2.json
+2026-03-31 17:36:15 [main] INFO  com.seleniumabstract.util.JsonUtil - testData is read com.seleniumabstract.tests.flightreservation.model.FlightReservationTestData@4a8a0099
+2026-03-31 17:36:15 [main] INFO  c.s.p.f.RegistrationPage - Initializing Registration page
+2026-03-31 17:36:18 [main] INFO  c.s.p.f.RegistrationPage - Navigating to Registration page: https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html#
+2026-03-31 17:36:19 [main] INFO  c.s.p.f.RegistrationPage - Registration page is loaded
+2026-03-31 17:36:19 [main] INFO  c.s.p.f.RegistrationPage - Entered user details: Jim Doe
+2026-03-31 17:36:19 [main] INFO  c.s.p.f.RegistrationPage - Entered user credentials: jim@selenium.com ****
+2026-03-31 17:36:19 [main] INFO  c.s.p.f.RegistrationPage - Entered user address: 123 Main St, Anytown, JimsCode
+2026-03-31 17:36:19 [main] INFO  c.s.p.f.RegistrationPage - Clicked on Register button
+2026-03-31 17:36:24 [main] INFO  c.s.p.f.FlightConfirmationPage - Confimation number is: 2026-3-1774958784244
+2026-03-31 17:36:24 [main] INFO  c.s.p.f.FlightConfirmationPage - Tax value is: $89 USD
+2026-03-31 17:36:24 [main] INFO  c.s.p.f.FlightConfirmationPage - Total price is:$1169 USD
+2026-03-31 17:36:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-31 17:36:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\VTIWAS2\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-31 17:36:26 [main] INFO  c.s.util.ResourceLoader - Reading resource from path: test-data/flightReservation/passenger3.json
+2026-03-31 17:36:26 [main] INFO  com.seleniumabstract.util.JsonUtil - testData is read com.seleniumabstract.tests.flightreservation.model.FlightReservationTestData@12219f6a
+2026-03-31 17:36:26 [main] INFO  c.s.p.f.RegistrationPage - Initializing Registration page
+2026-03-31 17:36:26 [main] INFO  c.s.p.f.RegistrationPage - Navigating to Registration page: https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html#
+2026-03-31 17:36:26 [main] INFO  c.s.p.f.RegistrationPage - Registration page is loaded
+2026-03-31 17:36:26 [main] INFO  c.s.p.f.RegistrationPage - Entered user details: Sally Doe
+2026-03-31 17:36:26 [main] INFO  c.s.p.f.RegistrationPage - Entered user credentials: sally@selenium.com ****
+2026-03-31 17:36:26 [main] INFO  c.s.p.f.RegistrationPage - Entered user address: 123 Main St, Anytown, SallysCode
+2026-03-31 17:36:26 [main] INFO  c.s.p.f.RegistrationPage - Clicked on Register button
+2026-03-31 17:36:33 [main] INFO  c.s.p.f.FlightConfirmationPage - Confimation number is: 2026-3-1774958793642
+2026-03-31 17:36:33 [main] INFO  c.s.p.f.FlightConfirmationPage - Tax value is: $89 USD
+2026-03-31 17:36:34 [main] INFO  c.s.p.f.FlightConfirmationPage - Total price is:$1753 USD
+2026-03-31 17:36:34 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+2026-03-31 17:36:34 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\VTIWAS2\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+2026-03-31 17:36:35 [main] INFO  c.s.util.ResourceLoader - Reading resource from path: test-data/flightReservation/passenger4.json
+2026-03-31 17:36:35 [main] INFO  com.seleniumabstract.util.JsonUtil - testData is read com.seleniumabstract.tests.flightreservation.model.FlightReservationTestData@143fefaf
+2026-03-31 17:36:35 [main] INFO  c.s.p.f.RegistrationPage - Initializing Registration page
+2026-03-31 17:36:35 [main] INFO  c.s.p.f.RegistrationPage - Navigating to Registration page: https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html#
+2026-03-31 17:36:35 [main] INFO  c.s.p.f.RegistrationPage - Registration page is loaded
+2026-03-31 17:36:36 [main] INFO  c.s.p.f.RegistrationPage - Entered user details: Simba King
+2026-03-31 17:36:36 [main] INFO  c.s.p.f.RegistrationPage - Entered user credentials: simba@selenium.com ****
+2026-03-31 17:36:36 [main] INFO  c.s.p.f.RegistrationPage - Entered user address: 123 Main St, Anytown, SimbasCode
+2026-03-31 17:36:36 [main] INFO  c.s.p.f.RegistrationPage - Clicked on Register button
+2026-03-31 17:36:42 [main] INFO  c.s.p.f.FlightConfirmationPage - Confimation number is: 2026-3-1774958802290
+2026-03-31 17:36:42 [main] INFO  c.s.p.f.FlightConfirmationPage - Tax value is: $89 USD
+2026-03-31 17:36:42 [main] INFO  c.s.p.f.FlightConfirmationPage - Total price is:$2338 USD

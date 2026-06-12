@@ -1,0 +1,11 @@
+{
+    "noOfPassengers": "4",
+    "expectedPrice": "$2338 USD",
+    "fristName": "Simba",
+    "lastName": "King",
+    "email": "simba@selenium.com",
+    "password": "simbaDocker",
+    "street": "123 Main St",
+    "city": "Anytown",
+    "zip": "SimbasCode"
+}

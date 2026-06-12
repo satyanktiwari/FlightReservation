@@ -1,0 +1,11 @@
+{
+    "noOfPassengers": "1",
+    "expectedPrice": "$584 USD",
+    "fristName": "John",
+    "lastName": "Doe",
+    "email": "john@selenium.com",
+    "password": "johnDocker",
+    "street": "123 Main St",
+    "city": "Anytown",
+    "zip": "JohnsCode"
+}
